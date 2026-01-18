@@ -33,6 +33,12 @@
       "title": "Create Task",
       "description": "Quickly create a new task",
       "mode": "view"
+    },
+    {
+      "name": "open-google-task",
+      "title": "Open Google-Task",
+      "description": "Open Google Tasks in the browser",
+      "mode": "no-view"
     }
   ],
   "preferences": [

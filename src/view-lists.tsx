@@ -27,6 +27,10 @@ export default function Command() {
     return <Detail isLoading={isLoading} />;
   }
 
+  if (lists.length === 1) {
+    return <ListView listId={lists[0].id} />;
+  }
+
   return (
     <List isLoading={isLoading}>
       {lists.map((list) => {
